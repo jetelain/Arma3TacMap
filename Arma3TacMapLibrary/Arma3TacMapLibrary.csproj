@@ -176,7 +176,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="HtmlSanitizer" Version="9.0.967" />
+    <PackageReference Include="HtmlSanitizer" Version="11.0.113" />
     <PackageReference Include="Jint" Version="4.0.3" />
     <PackageReference Include="Microsoft.Extensions.FileProviders.Embedded" Version="8.0.10" />
     <PackageReference Include="SixLabors.ImageSharp" Version="4.1.2" />
