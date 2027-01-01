@@ -3,13 +3,21 @@
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
     <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+    <PackageId>Arma3TacMapLibrary</PackageId>
+    <Version>2.0.0</Version>
     <Authors>Julien ETELAIN</Authors>
     <Product>Arma3TacMap</Product>
+    <Description>Library for Arma 3 Tactical Map (markers, map metadata, tactical map API client, and embedded map assets)</Description>
     <RepositoryUrl>https://github.com/jetelain/Arma3TacMap</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
     <PackageProjectUrl>https://github.com/jetelain/Arma3TacMap</PackageProjectUrl>
-    <PackageLicenseExpression></PackageLicenseExpression>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
-    <Version>1.1.0</Version>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(GITHUB_ACTIONS)' == 'true'">
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
   </PropertyGroup>
 
   <ItemGroup>
