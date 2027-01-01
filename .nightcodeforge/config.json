@@ -1,14 +1,21 @@
 {
-    "codeStack":  "dotnet",
-    "buildCommand":  "dotnet build --no-incremental",
-    "testCommand":  "dotnet test --no-build",
-    "formatCommand":  "dotnet format",
-    "buildTimeoutSeconds":  180,
-    "testTimeoutSeconds":  180,
-    "ignoreFormatFailures":  true,
-    "ncfVersion":  "1.0.0",
-    "baseBranch":  "main",
-    "container":  {
-                      "includePlaywrightDeps":  true
-                  }
+  "codeStack": "dotnet",
+  "buildCommand": "dotnet build --no-incremental",
+  "testCommand": "dotnet test --no-build",
+  "formatCommand": "dotnet format",
+  "buildTimeoutSeconds": 180,
+  "testTimeoutSeconds": 180,
+  "ignoreFormatFailures": true,
+  "ncfVersion": "1.0.0",
+  "baseBranch": "main",
+  "container": {
+    "stacks": null,
+    "sdkVersions": null,
+    "dotnetWorkloads": null,
+    "includePlaywrightDeps": true,
+    "includeAndroidSdk": null,
+    "androidApiLevels": null,
+    "platform": null,
+    "customDockerfile": null
+  }
 }
